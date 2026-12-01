@@ -5,6 +5,6 @@
   "outputDirectory": "dist",
   "cleanUrls": true,
   "rewrites": [
-    { "source": "/whatilike", "destination": "/index.html" }
+    { "source": "/whatilike", "destination": "/" }
   ]
 }
