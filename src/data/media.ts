@@ -19,7 +19,7 @@ games[4].image = localImage("games", "resident evil village.jpg");
 games[5].image = localImage("games", "black myth wukong.jpg");
 games[6].image = localImage("games", "doom eternal.jpg");
 
-export const anime = items(["One Piece", "Jujutsu Kaisen", "Chainsaw Man", "Tokyo Ghoul", "The Eminence in Shadow", "Fate/stay night franchise", "Hunter × Hunter", "Blue Lock"], ["ocean", "violet", "crimson", "smoke", "shadow", "gold", "emerald", "electric"], ["01", "呪", "CHAIN", "喰", "影", "英雄王", "H×H", "11"]);
+export const anime = items(["One Piece", "Jujutsu Kaisen", "Chainsaw Man", "Tokyo Ghoul"], ["ocean", "violet", "crimson", "smoke"], ["01", "呪", "CHAIN", "喰"]);
 anime[0].image = localImage("anime", "one piece.jpg");
 anime[1].image = localImage("anime", "jujutsu kaisen.jpg");
 anime[2].image = localImage("anime", "chainsaw man.jpg");
